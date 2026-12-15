@@ -1,7 +1,14 @@
 {
- "checked": "2026-12-13T22:01+00:00",
- "last_boe_day": "2026-12-13",
+ "checked": "2026-12-15T02:22+00:00",
+ "last_boe_day": "2026-12-15",
  "news": [
+  {
+   "id": "doc:ffdb4f80f72224ee",
+   "date": "2026-12-15",
+   "source": "INAP, convocatoria 2025",
+   "title": "Nuevo documento: Nota informativa de la Comisión Permanente de Selección",
+   "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/2026_12_14_Notainformativa2ejgestioneslibres_92XLB04SJF_154AB89SD658.pdf"
+  },
   {
    "id": "boe:BOE-A-2026-25208",
    "date": "2026-12-01",
@@ -1069,6 +1076,7 @@
   "doc:fdea07c502d9d7bc",
   "doc:fdf47b0d9700d45f",
   "doc:ff8eb48c39291b13",
-  "doc:ffbe17281f2b853c"
+  "doc:ffbe17281f2b853c",
+  "doc:ffdb4f80f72224ee"
  ]
 }
