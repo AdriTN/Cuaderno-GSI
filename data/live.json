@@ -1,7 +1,42 @@
 {
- "checked": "2026-12-16T02:30+00:00",
+ "checked": "2026-12-16T17:27+00:00",
  "last_boe_day": "2026-12-16",
  "news": [
+  {
+   "id": "doc:fe313ef1e6306afb",
+   "date": "2026-12-16",
+   "source": "INAP, convocatoria 2025",
+   "title": "Nuevo documento: Resolución por la que se aprueba la relación de opositores que han superado el segundo ejercicio de la fase de oposición",
+   "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/ResolucinsuperansegundoejercicioGSI-L_W1FWAW3KAE_154AB89SD658.pdf"
+  },
+  {
+   "id": "doc:c4f7733716996b44",
+   "date": "2026-12-16",
+   "source": "INAP, convocatoria 2025",
+   "title": "Nuevo documento: Acceso general",
+   "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/2-GSI-L-SUP_GEN_T82YZ7BW72_154AB89SD658.pdf"
+  },
+  {
+   "id": "doc:09525d3b8ea190ab",
+   "date": "2026-12-16",
+   "source": "INAP, convocatoria 2025",
+   "title": "Nuevo documento: Cupo Norma Común 13",
+   "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/2-GSI-L-SUP_CRD_SF9I57CNA5_154AB89SD658.pdf"
+  },
+  {
+   "id": "doc:5323dab966292988",
+   "date": "2026-12-16",
+   "source": "INAP, convocatoria 2025",
+   "title": "Nuevo documento: Nota informativa puntuaciones mínimas",
+   "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/Puntuacionesminimassegundoejercicio2025GSI-L_P7CVDHVRFZ_154AB89SD658.pdf"
+  },
+  {
+   "id": "doc:3c28bf29c7586f2e",
+   "date": "2026-12-16",
+   "source": "INAP, convocatoria 2025",
+   "title": "Nuevo documento: Nota informativa",
+   "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-12/NotainformativaFrmulaTransformada_D4RO7NPTD4_154AB89SD658.pdf"
+  },
   {
    "id": "doc:ffdb4f80f72224ee",
    "date": "2026-12-15",
@@ -855,6 +890,7 @@
   "doc:028c6f3304ceb9dd",
   "doc:065a19d6929f15a0",
   "doc:06edcd23e8772122",
+  "doc:09525d3b8ea190ab",
   "doc:09f9aa1f6c4aa3f5",
   "doc:0d6c803b5e382ea3",
   "doc:0efcff65809ee980",
@@ -895,6 +931,7 @@
   "doc:3921633a3f2d2bf5",
   "doc:3b40126ae72ea94f",
   "doc:3b71feeb2a050d58",
+  "doc:3c28bf29c7586f2e",
   "doc:3c2a729f4197cce5",
   "doc:3d30a8cf6dda6795",
   "doc:3d42d0c266940380",
@@ -921,6 +958,7 @@
   "doc:4a36ec6315693153",
   "doc:4f9502de227e011a",
   "doc:4fe5924f05ed2b11",
+  "doc:5323dab966292988",
   "doc:5355db95aca936a1",
   "doc:536061715e279600",
   "doc:53c9a1aca819852e",
@@ -1026,6 +1064,7 @@
   "doc:bd678b99b81ecda1",
   "doc:be6a54d8aa6615c1",
   "doc:c1694b74d8c67b90",
+  "doc:c4f7733716996b44",
   "doc:c6b4fba193888c8b",
   "doc:c7dd3d8e30d715ac",
   "doc:c91f3dae83d8b9e7",
@@ -1075,6 +1114,7 @@
   "doc:fc469f9e3ad40683",
   "doc:fdea07c502d9d7bc",
   "doc:fdf47b0d9700d45f",
+  "doc:fe313ef1e6306afb",
   "doc:ff8eb48c39291b13",
   "doc:ffbe17281f2b853c",
   "doc:ffdb4f80f72224ee"
